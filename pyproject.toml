@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "httploadtest"
+version = "0.1.0"
+description = "Load tests of services with k6: request files, the k6 run, its summary, and reporting."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pyyaml"
+]
+
+[project.urls]
+Homepage = "https://github.com/maaroofunbxd/httploadtest"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
